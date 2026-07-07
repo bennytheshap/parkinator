@@ -6,9 +6,11 @@ The UW T2 permit portal (`https://uwts.t2hosted.com/Account/Portal`) sits behind
 
 ## Run
 
+**The dependencies used by this project may only work on mobile devices.** So make sure to choose a mobile device as a run target.
+
 ```bash
 flutter pub get
-flutter run -d <device>
+flutter run
 ```
 
 On launch, if your session has expired the app automatically enters the UW NetID sign-in flow. After logging in (NetID + Duo), tap **Buy today's permit**. See `CLAUDE.md` for architecture and development notes.
